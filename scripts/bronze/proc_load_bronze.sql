@@ -1,4 +1,18 @@
+/*
+======================================================
+Stored Procedure: Load Bronze Layer (Source -> Bronze)
+======================================================
+Purpose:
+  Script creates a stored procedure that loads data into the "bronze" schema, data from the external CSV files.
+  The tables will first be truncated before data is loaded. Then utilizing "Bulk Insert" to load the data from
+  the CSV files into the bronze tables.
 
+Parameters:
+  None.
+
+Usage Example:
+  EXEC bronze.load_bronze
+*/
 
 CREATE OR ALTER PROCEDURE bronze.load_bronze AS
 BEGIN
