@@ -1,3 +1,12 @@
+/*
+======================================================
+DDL Script: Create Bronze Tables
+======================================================
+Purpose:
+  Script checks for tables in the "bronze" schema. If they exists, those tables are dropped and are recreated.
+  Otherwise, all "bronze" tables are created normally.
+*/
+
 IF OBJECT_ID ('bronze.crm_cust_info', 'U') IS NOT NULL
 	DROP TABLE bronze.crm_cust_info;
 CREATE TABLE bronze.crm_cust_info (
